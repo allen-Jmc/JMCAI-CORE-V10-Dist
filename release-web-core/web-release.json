@@ -1,10 +1,10 @@
 {
-  "version": "10.0.50",
+  "version": "10.0.51",
   "minAppVersion": "10.0.30",
-  "zipName": "web-core-v10.0.50.zip",
-  "sha256": "0048168176d17b714a8996e0bf7f11a00799c385a2f483de0ccbaa24bb1d1fef",
-  "fileSize": 16058661,
-  "buildTime": "2026-11-23T10:44:16.348Z",
-  "url": "https://raw.githubusercontent.com/allen-Jmc/JMCAI-CORE-V10-Dist/main/release-web-core/web-core-v10.0.50.zip",
-  "fileSizeText": "15.3 MB"
+  "zipName": "web-core-v10.0.51.zip",
+  "sha256": "ef6b8321a7d85da9f6aed41a5c44bd51c83d59d5090228d3f48fa803237edb4f",
+  "fileSize": 16103094,
+  "buildTime": "2026-12-09T23:17:16.908Z",
+  "url": "https://raw.githubusercontent.com/allen-Jmc/JMCAI-CORE-V10-Dist/main/release-web-core/web-core-v10.0.51.zip",
+  "fileSizeText": "15.4 MB"
 }
